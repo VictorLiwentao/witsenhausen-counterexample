@@ -4,6 +4,8 @@
 
 [Paper (PDF)](paper/witsenhausen.pdf) · [Lean statement](Challenge.lean) · [Lean theorem](SolvedProblems/Witsenhausen.lean#L195-L202) · [Proof guide](paper/verification.md) · [LaTeX](paper/witsenhausen.tex) · [Citation](CITATION.cff)
 
+[![Palomar registration](https://data.palomar-registry.org/badges/PALOMAR-2026-12-22-000061.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000061) · [6 named theorems in v1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000061&version=1) · [Source `f9d61ca`](https://github.com/VictorLiwentao/witsenhausen-counterexample/tree/f9d61caa5e6c3e0edd9830ac9f03cc2c88253e7b) · Statement dependencies: Mathlib only
+
 In [Witsenhausen’s two-controller problem](https://doi.org/10.1137/0306011), the first controller can spend energy moving a Gaussian state to make it easier for the second controller to estimate through noise. Which pair of policies minimizes the total cost?
 
 **Theorem 1.1** gives the exact minimum as a limit of rational scores with a two-sided error bound. It selects a globally optimal pair as a limit of finite choices for every positive first-stage weight and initial standard deviation. All optimal pairs arise from infinite paths of the same construction, up to null sets.
